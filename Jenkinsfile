@@ -21,7 +21,7 @@ pipeline {
                 sh '''
                     ./mvnw package -DskipTests \
                     -Dquarkus.jib.base-jvm-image=quay.io/redhattraining/do400-java-alpine-openjdk11-jre:latest \
-                    -Dquus.container--Dquarkus.container-image.registry=quay.io \
+                    -Dquarkus.container-image.registry=quay.io \
                     -Dquarkus.container-image.group=$QUAY_USR \
                     -Dquarkus.container-image.name=do400-deploying-lab \
                     -Dquarkus.container-image.username=$QUAY_USR \
